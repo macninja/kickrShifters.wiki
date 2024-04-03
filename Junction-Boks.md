@@ -12,7 +12,9 @@ For at forbinde protokollen har jeg købt et Micro Jack 2.5-3.5 4-pols han-han k
 https://www.aliexpress.com/item/1005004881971468.html?spm=a2g0o.order_list.order_list_main.41.1a261802xRutnk
 
 Og til at forbinde til et breadboard en 3.5 Micro Jack terminal plug.
+
 [4 poles 3.5mm female](https://www.aliexpress.com/item/1005006294064379.html?spm=a2g0o.order_list.order_list_main.53.1a261802xRutnk)
-![cltgxdd-Earphone-Audio-Jack-2-3-4-Pole-3-5mm-2-5mm-Connector-Mono-Stereo-Channel jpg_80x80 jpg_](https://github.com/macninja/kickrSatelliteShifters/assets/873933/712f0c3e-ab69-4690-8361-8ab1db4eecfe)
+
+![Audio-Jack-2-3-4-Pole-3-5mm-2-5mm-Connector-Mono-Stereo-Channel](../assets/873933/37c9e3b6-6fcb-4dd2-91b4-4ab9f43cc7dc)
 
 Da stikket i junction boksen er meget dyb kan en Male audio plug ikke bruges da de ikke har "krave".
