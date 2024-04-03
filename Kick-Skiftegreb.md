@@ -9,19 +9,19 @@ Hvert greb har 6 kontakter.
 
 1 på indersiden ved tommel.
 
-![IMG_3316](https://github.com/macninja/kickrSatelliteShifters/assets/873933/59a07a33-1947-4559-9b98-e76268d3bd2d)
+![Bremsegreb](https://github.com/macninja/kickrShifters/assets/873933/5abe27c7-6da4-4833-9a0e-210cc7c8b35c)
 
 2 på toppen (Hood)
 
-![Hood](https://github.com/macninja/kickrSatelliteShifters/assets/873933/29ae9db7-4d3a-415e-883b-1b611a6bc68a)
+![Hood](https://github.com/macninja/kickrShifters/assets/873933/77cf2862-a6ca-49fd-af42-5e2b817077e9)
 
 1 i bremsen. Så den bremser når man klemmer den.
 
-![IMG_3669](https://github.com/macninja/kickrSatelliteShifters/assets/873933/ce2d69e6-f4a3-4902-a6bb-54d6386a186c)
+![Greb](https://github.com/macninja/kickrShifters/assets/873933/22a7f07e-ad8c-4b25-86f4-00aa38c06478)
 
 2 bag bremsen. En for hvert skiftegreb.
 
-![IMG_3670](https://github.com/macninja/kickrSatelliteShifters/assets/873933/330bbaf4-1ede-452d-80cc-e21a2d620858)
+![Under tangent](https://github.com/macninja/kickrShifters/assets/873933/328730ac-62b4-4cd6-8660-38fa59b2a14d)
 
 Den inderste tangent, med mønster, trykker den inderste kontakt.
 Den yderste, trykker den yderste kontakt.
@@ -30,9 +30,9 @@ Skruerne er T6 Torx
 
 Bag dækslet ved tommelkontakten er den primære chip.
 
-![IMG_3319](https://github.com/macninja/kickrSatelliteShifters/assets/873933/f04885f9-02f2-4c13-990b-6c93e9c8c6d5)
+![Primær board front](https://github.com/macninja/kickrShifters/assets/873933/2563ae32-f903-4f5c-86c9-2cbf3aa67bab)
 
-![IMG_3318](https://github.com/macninja/kickrSatelliteShifters/assets/873933/f07fd0ac-9d7d-4ea9-ad68-61e9380080f1)
+![Primær board bag](https://github.com/macninja/kickrShifters/assets/873933/36381803-81c1-46b6-9497-8133e53f8399)
 
 Chippen på det første printboard er en Texas Instruments TCA8418
 Der står PZ418 på chippen  
@@ -41,11 +41,11 @@ Der står PZ418 på chippen
 
 Under Hood dækslet er der et mindre board med de to knapper.
 
-![IMG_3672](https://github.com/macninja/kickrSatelliteShifters/assets/873933/43f5a552-ffe7-447d-8226-256caf37a6c3)
+![Hood board front](https://github.com/macninja/kickrShifters/assets/873933/255286dc-659e-4bad-b2ee-09816b025f82)
 
 Under det board er der kontakten som bremsen trykker på med en lille vippe kontakt.
 
-![IMG_3673](https://github.com/macninja/kickrSatelliteShifters/assets/873933/3dacb85d-016b-4840-a549-01355256fc58)
+![Hood board bag](https://github.com/macninja/kickrShifters/assets/873933/4f660aad-ab85-499f-b0d9-2cfa8ea9925b)
 
 Bremsegrebet vipper på en pal der er trykket ind. (Ikke forsøgt adskilt.... endnu)
 
@@ -53,7 +53,7 @@ Bremsegrebet vipper på en pal der er trykket ind. (Ikke forsøgt adskilt.... en
 
 Bremsegrep er forbundet til junction boxen på cyklen med et 4 pols 2,5 microjack.
 
-![IMG_3324](https://github.com/macninja/kickrSatelliteShifters/assets/873933/a6befc79-862c-4617-81c4-b03908c9c22b)
+![Micro jack 2.5](https://github.com/macninja/kickrShifters/assets/873933/76b9a132-35e7-4cf4-93e1-685d95ed4d41)
 
 Der er 4 kabler fra junction boksen til bremsegreb
 * `+` Rød - `PWR` (3.5v)
@@ -61,13 +61,13 @@ Der er 4 kabler fra junction boksen til bremsegreb
 * `C` Grøn - `Clock`
 * `-` Sort - `GND`
 
-![Jack_Connector](https://github.com/macninja/kickrSatelliteShifters/assets/873933/f4934722-3500-44f4-9b02-1ce761d06780)
+![Jack_Connector](https://github.com/macninja/kickrShifters/assets/873933/bb4e8865-b75b-4c2b-a89c-7c2a7e864638)
 
 Forbindelsen i skiftegrebet fra cyklen er et ZHR-4  
 
-![IMG_3320](https://github.com/macninja/kickrSatelliteShifters/assets/873933/e2f9f418-866a-45e3-bf15-a1a46c126c34)
+![ZHR-4](https://github.com/macninja/kickrShifters/assets/873933/51c7ebaf-976c-4441-9e77-b2df71dbde3a)
 
-![IMG_3321](https://github.com/macninja/kickrSatelliteShifters/assets/873933/937fbf30-0a74-4f66-974e-bba478f3dbf7)
+![ZHR-4](https://github.com/macninja/kickrShifters/assets/873933/256c3745-93ad-41a8-a3e6-e88f92213922)
 
 Han stik [DigiKey](https://www.digikey.dk/da/products/detail/jst-sales-america-inc/ZHR-4/608643)
 
@@ -79,21 +79,21 @@ Connectorer 26-28AWG [DigiKey](https://www.digikey.dk/da/products/detail/jst-sal
 På pcb er det et S4B-ZR-SM4A-TF
 [DigiKey](https://www.digikey.dk/da/products/detail/jst-sales-america-inc/S4B-ZR-SM4A-TF/926602)
 
-![IMG_3323](https://github.com/macninja/kickrSatelliteShifters/assets/873933/8f740bff-5456-4288-9d07-61d076b788c1)
+![S4B-ZR-SM4A-TF](https://github.com/macninja/kickrShifters/assets/873933/e250fd85-b66d-40a7-bea0-ada2e51df777)
 
-![IMG_3322](https://github.com/macninja/kickrSatelliteShifters/assets/873933/fd9a1aa6-edcd-4312-a641-de7bfb6243be)
+![S4B-ZR-SM4A-TF](https://github.com/macninja/kickrShifters/assets/873933/8ab2009b-f3b8-499c-8af8-37b8997ce180)
 
 Alle er fundet hos Digikey.
 
 Krimp tangen er bestilt hos Aliexpress.
 
-![81nd2NDJBbL _AC_SX679_](https://github.com/macninja/kickrSatelliteShifters/assets/873933/ea4a4b38-752d-4047-95e7-9a05764b7a15)
+![SN-2549](https://github.com/macninja/kickrShifters/assets/873933/2fe3c4a2-2674-4f16-9a45-aeeb55eb8915)
 
 [SN-2549](https://www.aliexpress.com/item/1005006226243404.html?spm=a2g0o.order_list.order_list_main.64.1a261802xRutnk)
 
 ## Schematics
 
-![Left_Shift_Schematics](https://github.com/macninja/kickrSatelliteShifters/assets/873933/d7dd4aee-c963-4bfc-8272-16136517111d)
+![Left_Shift_Schematics](https://github.com/macninja/kickrShifters/assets/873933/ef9b44fa-5269-44fc-94ea-531036393995)
 
 ## Protocol
 
@@ -121,11 +121,9 @@ Overall, this IC seems well-suited for applications requiring the management of 
 For at forbinde og analysere kommunikationen har jeg købt probes som disse.
 
 [Test Hoooks](https://www.aliexpress.com/item/1005003562332235.html?spm=a2g0o.order_list.order_list_main.11.1a261802xRutnk)
-![20-30CM-Test-Hook-Clip-Logic-Analyzer-Cable-Gripper-Probe-Jumper-Wire-Clamp-Kit-Yellow-Red jpg_80x80 jpg_]
-(https://github.com/macninja/kickrSatelliteShifters/assets/873933/38a75b64-bbe8-4fec-b119-6cc84bf78fd3)
+![Probes](https://github.com/macninja/kickrShifters/assets/873933/3a5d7fae-7d71-454a-a56c-00855b312242)
 
 Købte dem uden kabler. Dem køber jeg **ALDRIG** igen da de skal loddes. Det var et mareridt!
 Men har nu 4 til at måle kredsløb og forbinde et greb til et breadboard.
 
-![IMG_3674](https://github.com/macninja/kickrSatelliteShifters/assets/873933/c9b7f75f-63a1-4975-8812-0add14adff77)
-
+![Probes lodet](https://github.com/macninja/kickrShifters/assets/873933/dc90532f-98ae-436e-9d22-9dbbfcceedac)
