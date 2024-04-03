@@ -121,6 +121,7 @@ Overall, this IC seems well-suited for applications requiring the management of 
 For at forbinde og analysere kommunikationen har jeg købt probes som disse.
 
 [Test Hoooks](https://www.aliexpress.com/item/1005003562332235.html?spm=a2g0o.order_list.order_list_main.11.1a261802xRutnk)
+
 ![Probes](https://github.com/macninja/kickrShifters/assets/873933/3a5d7fae-7d71-454a-a56c-00855b312242)
 
 Købte dem uden kabler. Dem køber jeg **ALDRIG** igen da de skal loddes. Det var et mareridt!
