@@ -9,7 +9,7 @@ Hvert greb har 6 kontakter.
 
 1 på indersiden ved tommel.
 
-![Bremsegreb](https://github.com/macninja/kickrShifters/assets/873933/5abe27c7-6da4-4833-9a0e-210cc7c8b35c)
+![Bremsegreb](../blob/main/assets/873933/5abe27c7-6da4-4833-9a0e-210cc7c8b35c)
 
 2 på toppen (Hood)
 
