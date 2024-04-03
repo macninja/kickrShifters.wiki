@@ -13,15 +13,15 @@ Hvert greb har 6 kontakter.
 
 2 på toppen (Hood)
 
-![Hood](https://github.com/macninja/kickrShifters/assets/873933/77cf2862-a6ca-49fd-af42-5e2b817077e9)
+![Hood](../assets/873933/77cf2862-a6ca-49fd-af42-5e2b817077e9)
 
 1 i bremsen. Så den bremser når man klemmer den.
 
-![Greb](https://github.com/macninja/kickrShifters/assets/873933/22a7f07e-ad8c-4b25-86f4-00aa38c06478)
+![Greb](../assets/873933/22a7f07e-ad8c-4b25-86f4-00aa38c06478)
 
 2 bag bremsen. En for hvert skiftegreb.
 
-![Under tangent](https://github.com/macninja/kickrShifters/assets/873933/328730ac-62b4-4cd6-8660-38fa59b2a14d)
+![Under tangent](../assets/873933/328730ac-62b4-4cd6-8660-38fa59b2a14d)
 
 Den inderste tangent, med mønster, trykker den inderste kontakt.
 Den yderste, trykker den yderste kontakt.
@@ -30,9 +30,9 @@ Skruerne er T6 Torx
 
 Bag dækslet ved tommelkontakten er den primære chip.
 
-![Primær board front](https://github.com/macninja/kickrShifters/assets/873933/2563ae32-f903-4f5c-86c9-2cbf3aa67bab)
+![Primær board front](../assets/873933/2563ae32-f903-4f5c-86c9-2cbf3aa67bab)
 
-![Primær board bag](https://github.com/macninja/kickrShifters/assets/873933/36381803-81c1-46b6-9497-8133e53f8399)
+![Primær board bag](../assets/873933/36381803-81c1-46b6-9497-8133e53f8399)
 
 Chippen på det første printboard er en Texas Instruments TCA8418
 Der står PZ418 på chippen  
@@ -41,11 +41,11 @@ Der står PZ418 på chippen
 
 Under Hood dækslet er der et mindre board med de to knapper.
 
-![Hood board front](https://github.com/macninja/kickrShifters/assets/873933/255286dc-659e-4bad-b2ee-09816b025f82)
+![Hood board front](../assets/873933/255286dc-659e-4bad-b2ee-09816b025f82)
 
 Under det board er der kontakten som bremsen trykker på med en lille vippe kontakt.
 
-![Hood board bag](https://github.com/macninja/kickrShifters/assets/873933/4f660aad-ab85-499f-b0d9-2cfa8ea9925b)
+![Hood board bag](../assets/873933/4f660aad-ab85-499f-b0d9-2cfa8ea9925b)
 
 Bremsegrebet vipper på en pal der er trykket ind. (Ikke forsøgt adskilt.... endnu)
 
@@ -53,7 +53,7 @@ Bremsegrebet vipper på en pal der er trykket ind. (Ikke forsøgt adskilt.... en
 
 Bremsegrep er forbundet til junction boxen på cyklen med et 4 pols 2,5 microjack.
 
-![Micro jack 2.5](https://github.com/macninja/kickrShifters/assets/873933/76b9a132-35e7-4cf4-93e1-685d95ed4d41)
+![Micro jack 2.5](../assets/873933/76b9a132-35e7-4cf4-93e1-685d95ed4d41)
 
 Der er 4 kabler fra junction boksen til bremsegreb
 * `+` Rød - `PWR` (3.5v)
@@ -61,13 +61,13 @@ Der er 4 kabler fra junction boksen til bremsegreb
 * `C` Grøn - `Clock`
 * `-` Sort - `GND`
 
-![Jack_Connector](https://github.com/macninja/kickrShifters/assets/873933/bb4e8865-b75b-4c2b-a89c-7c2a7e864638)
+![Jack_Connector](../assets/873933/bb4e8865-b75b-4c2b-a89c-7c2a7e864638)
 
 Forbindelsen i skiftegrebet fra cyklen er et ZHR-4  
 
-![ZHR-4](https://github.com/macninja/kickrShifters/assets/873933/51c7ebaf-976c-4441-9e77-b2df71dbde3a)
+![ZHR-4](../assets/873933/51c7ebaf-976c-4441-9e77-b2df71dbde3a)
 
-![ZHR-4](https://github.com/macninja/kickrShifters/assets/873933/256c3745-93ad-41a8-a3e6-e88f92213922)
+![ZHR-4](../assets/873933/256c3745-93ad-41a8-a3e6-e88f92213922)
 
 Han stik [DigiKey](https://www.digikey.dk/da/products/detail/jst-sales-america-inc/ZHR-4/608643)
 
@@ -79,21 +79,21 @@ Connectorer 26-28AWG [DigiKey](https://www.digikey.dk/da/products/detail/jst-sal
 På pcb er det et S4B-ZR-SM4A-TF
 [DigiKey](https://www.digikey.dk/da/products/detail/jst-sales-america-inc/S4B-ZR-SM4A-TF/926602)
 
-![S4B-ZR-SM4A-TF](https://github.com/macninja/kickrShifters/assets/873933/e250fd85-b66d-40a7-bea0-ada2e51df777)
+![S4B-ZR-SM4A-TF](../assets/873933/e250fd85-b66d-40a7-bea0-ada2e51df777)
 
-![S4B-ZR-SM4A-TF](https://github.com/macninja/kickrShifters/assets/873933/8ab2009b-f3b8-499c-8af8-37b8997ce180)
+![S4B-ZR-SM4A-TF](../assets/873933/8ab2009b-f3b8-499c-8af8-37b8997ce180)
 
 Alle er fundet hos Digikey.
 
 Krimp tangen er bestilt hos Aliexpress.
 
-![SN-2549](https://github.com/macninja/kickrShifters/assets/873933/2fe3c4a2-2674-4f16-9a45-aeeb55eb8915)
+![SN-2549](../assets/873933/2fe3c4a2-2674-4f16-9a45-aeeb55eb8915)
 
 [SN-2549](https://www.aliexpress.com/item/1005006226243404.html?spm=a2g0o.order_list.order_list_main.64.1a261802xRutnk)
 
 ## Schematics
 
-![Left_Shift_Schematics](https://github.com/macninja/kickrShifters/assets/873933/ef9b44fa-5269-44fc-94ea-531036393995)
+![Left_Shift_Schematics](../assets/873933/ef9b44fa-5269-44fc-94ea-531036393995)
 
 ## Protocol
 
@@ -122,9 +122,9 @@ For at forbinde og analysere kommunikationen har jeg købt probes som disse.
 
 [Test Hoooks](https://www.aliexpress.com/item/1005003562332235.html?spm=a2g0o.order_list.order_list_main.11.1a261802xRutnk)
 
-![Probes](https://github.com/macninja/kickrShifters/assets/873933/3a5d7fae-7d71-454a-a56c-00855b312242)
+![Probes](../assets/873933/3a5d7fae-7d71-454a-a56c-00855b312242)
 
 Købte dem uden kabler. Dem køber jeg **ALDRIG** igen da de skal loddes. Det var et mareridt!
 Men har nu 4 til at måle kredsløb og forbinde et greb til et breadboard.
 
-![Probes lodet](https://github.com/macninja/kickrShifters/assets/873933/dc90532f-98ae-436e-9d22-9dbbfcceedac)
+![Probes lodet](../assets/873933/dc90532f-98ae-436e-9d22-9dbbfcceedac)
