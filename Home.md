@@ -1,1 +1,1 @@
-Welcome to the kickrShifters wiki!
+Welcome to the kickrSatelliteShifters wiki!
